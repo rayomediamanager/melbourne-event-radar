@@ -1408,5 +1408,76 @@
     "audience": "Corporate Event Planners, MICE Buyers, Global Tourism Bureaus, Event Suppliers",
     "priceFrom": "Trade Buyer & Visitor Registration via AIME",
     "featured": true
+  },
+  {
+    "id": "the-game-expo-2027",
+    "name": "The Game Expo | 2027",
+    "startDate": "2027-04-03",
+    "endDate": "2027-04-04",
+    "dateDisplay": "3–4 April 2027",
+    "venue": "Melbourne Convention and Exhibition Centre",
+    "suburb": "South Wharf",
+    "category": "Expo",
+    "organiser": "The Game Expo",
+    "description": "A gaming exhibition and convention featuring expo exhibitors, tournaments, freeplay and PC LAN gaming, a tabletop gaming library, indie games, an artists alley, cosplay contests, and content creator meet-and-greets.",
+    "officialWebsite": "https://www.thegameexpo.com/",
+    "sourceUrl": "https://www.mcec.com.au/whats-on/2027/04/the-game-expo-2027",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Digital Entertainment, Gaming & Pop Culture",
+    "industryCategories": [
+      "Creative"
+    ],
+    "audience": "Gamers, Indie Developers, Esports Players, Content Creators & Exhibitors",
+    "priceFrom": "Tickets via The Game Expo",
+    "featured": false
+  },
+  {
+    "id": "melbourne-home-show-2027",
+    "name": "Melbourne Home Show 2027",
+    "startDate": "2027-04-16",
+    "endDate": "2027-04-18",
+    "dateDisplay": "16–18 April 2027",
+    "venue": "Melbourne Convention and Exhibition Centre",
+    "suburb": "South Wharf",
+    "category": "Expo",
+    "organiser": "Exhibitions & Events Australia (EEA)",
+    "description": "A home improvement, renovation, and building exhibition connecting visitors with home product exhibitors, renovation and building experts, show specials, and seminars.",
+    "officialWebsite": "https://homeshows.com.au/melbourne/",
+    "sourceUrl": "https://www.mcec.com.au/whats-on/2027/05/melbourne-home-show-2027",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Home Improvement, Renovation & Building",
+    "industryCategories": [
+      "Infrastructure",
+      "Commerce"
+    ],
+    "audience": "Homeowners, Renovators, Builders, Architects & Home Product Suppliers",
+    "priceFrom": "Tickets via Melbourne Home Show",
+    "featured": false
+  },
+  {
+    "id": "ausfitness-expo-melbourne-2027",
+    "name": "AusFitness Expo Melbourne 2027",
+    "startDate": "2027-04-17",
+    "endDate": "2027-04-18",
+    "dateDisplay": "17–18 April 2027",
+    "venue": "Melbourne Convention and Exhibition Centre",
+    "suburb": "South Wharf",
+    "category": "Expo",
+    "organiser": "AusFitness Expo",
+    "description": "A fitness, active-health, nutrition, and live sport expo and industry showcase featuring fitness and wellness brand exhibits, live competitions (including functional fitness, strongman, powerlifting, and street workout), and product demonstrations.",
+    "officialWebsite": "https://ausfitnessexpo.com.au/melbourne",
+    "sourceUrl": "https://www.mcec.com.au/whats-on/2027/04/aus-fitness-expo-2027",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Fitness, Active Health, Nutrition & Live Sport",
+    "industryCategories": [
+      "Healthcare",
+      "Commerce"
+    ],
+    "audience": "Fitness Professionals, Athletes, Health & Nutrition Brands, Gym Enthusiasts",
+    "priceFrom": "Tickets via AusFitness Expo",
+    "featured": false
   }
 ]
