@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useCallback, useRef } from 'react';
 import { Header } from './components/Header';
 import { MonthSelector } from './components/MonthSelector';
 import { FilterBar } from './components/FilterBar';
@@ -8,8 +8,8 @@ import { SuggestEventModal } from './components/SuggestEventModal';
 import { Footer } from './components/Footer';
 import { EVENTS, getVenuesList, isPrimaryVenue, isEventMatchingIndustry } from './data/events';
 import { MelbourneEvent } from './types';
-import { SearchX, Archive, History, ArrowLeft, Clock, ArrowUpDown } from 'lucide-react';
-import { AnimatePresence } from 'motion/react';
+import { SearchX, Archive, History, ArrowLeft, Clock, ArrowUpDown, Check } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
 import { useTheme } from './context/ThemeContext';
 import { 
   getLocalDateString, 
@@ -19,6 +19,34 @@ import {
   isEventCompleted, 
   formatMonthLabel 
 } from './utils/dateUtils';
+
+const DEFAULT_PAGE_TITLE = 'Melbourne Event Radar';
+
+async function copyTextToClipboard(text: string): Promise<boolean> {
+  if (navigator.clipboard && window.isSecureContext) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch {
+      // Fallback below if clipboard API is blocked in embedded iframe
+    }
+  }
+  try {
+    const textarea = document.createElement('textarea');
+    textarea.value = text;
+    textarea.style.position = 'fixed';
+    textarea.style.left = '-9999px';
+    textarea.style.top = '-9999px';
+    document.body.appendChild(textarea);
+    textarea.focus();
+    textarea.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(textarea);
+    return ok;
+  } catch {
+    return false;
+  }
+}
 
 export default function App() {
   const { isDark } = useTheme();
@@ -62,8 +90,105 @@ export default function App() {
   // Sorting order specifically inside Past Events Archive view ('desc' = most recent first, 'asc' = oldest first)
   const [archiveSortOrder, setArchiveSortOrder] = useState<'desc' | 'asc'>('desc');
 
-  const [activeModalEvent, setActiveModalEvent] = useState<MelbourneEvent | null>(null);
+  const [activeModalEvent, setActiveModalEvent] = useState<MelbourneEvent | null>(() => {
+    if (typeof window === 'undefined') return null;
+    const slug = new URLSearchParams(window.location.search).get('event');
+    if (!slug) return null;
+    return EVENTS.find((e) => e.id === slug) || null;
+  });
   const [isSuggestModalOpen, setIsSuggestModalOpen] = useState<boolean>(false);
+  const [toastMessage, setToastMessage] = useState<string | null>(null);
+  const toastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const showToast = useCallback((message: string) => {
+    setToastMessage(message);
+    if (toastTimerRef.current) {
+      clearTimeout(toastTimerRef.current);
+    }
+    toastTimerRef.current = setTimeout(() => {
+      setToastMessage(null);
+      toastTimerRef.current = null;
+    }, 2500);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (toastTimerRef.current) {
+        clearTimeout(toastTimerRef.current);
+      }
+    };
+  }, []);
+
+  // Sync browser page <title> dynamically to match the open event
+  useEffect(() => {
+    if (activeModalEvent) {
+      document.title = `${activeModalEvent.name} | ${DEFAULT_PAGE_TITLE}`;
+    } else {
+      document.title = DEFAULT_PAGE_TITLE;
+    }
+  }, [activeModalEvent]);
+
+  // Listen to browser Back/Forward navigation to sync modal state with ?event=slug
+  useEffect(() => {
+    const handlePopState = () => {
+      const slug = new URLSearchParams(window.location.search).get('event');
+      if (slug) {
+        const matched = EVENTS.find((e) => e.id === slug) || null;
+        setActiveModalEvent(matched);
+      } else {
+        setActiveModalEvent(null);
+      }
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
+  const updateEventUrlParam = useCallback((eventId: string | null, replace: boolean = false) => {
+    const url = new URL(window.location.href);
+    const currentParam = url.searchParams.get('event');
+
+    if (eventId) {
+      if (currentParam !== eventId) {
+        url.searchParams.set('event', eventId);
+        if (replace) {
+          window.history.replaceState({ eventId }, '', url.toString());
+        } else {
+          window.history.pushState({ eventId }, '', url.toString());
+        }
+      }
+    } else if (currentParam !== null) {
+      url.searchParams.delete('event');
+      if (replace) {
+        window.history.replaceState({}, '', url.toString());
+      } else {
+        window.history.pushState({}, '', url.toString());
+      }
+    }
+    return url.toString();
+  }, []);
+
+  const handleOpenEventModal = useCallback((event: MelbourneEvent) => {
+    setActiveModalEvent(event);
+    updateEventUrlParam(event.id, false);
+  }, [updateEventUrlParam]);
+
+  const handleCloseEventModal = useCallback(() => {
+    setActiveModalEvent(null);
+    updateEventUrlParam(null, false);
+  }, [updateEventUrlParam]);
+
+  const handleShareEvent = useCallback(async (event: MelbourneEvent) => {
+    const url = new URL(window.location.href);
+    url.searchParams.set('event', event.id);
+    const shareUrl = url.toString();
+
+    if (new URLSearchParams(window.location.search).get('event') !== event.id) {
+      window.history.replaceState({ eventId: event.id }, '', shareUrl);
+    }
+
+    await copyTextToClipboard(shareUrl);
+    showToast('Link copied!');
+  }, [showToast]);
 
   // Safeguard: if selected month is a past month (< currentMonthKey), route straight to archive
   useEffect(() => {
@@ -412,7 +537,8 @@ export default function App() {
                 key={event.id}
                 event={event}
                 todayStr={todayStr}
-                onViewDetails={setActiveModalEvent}
+                onViewDetails={handleOpenEventModal}
+                onShare={handleShareEvent}
               />
             ))}
           </div>
@@ -460,7 +586,8 @@ export default function App() {
           <EventDetailModal
             event={activeModalEvent}
             todayStr={todayStr}
-            onClose={() => setActiveModalEvent(null)}
+            onClose={handleCloseEventModal}
+            onShare={handleShareEvent}
           />
         )}
       </AnimatePresence>
@@ -472,6 +599,30 @@ export default function App() {
             isOpen={isSuggestModalOpen}
             onClose={() => setIsSuggestModalOpen(false)}
           />
+        )}
+      </AnimatePresence>
+
+      {/* Clipboard Share Confirmation Toast */}
+      <AnimatePresence>
+        {toastMessage && (
+          <motion.div
+            initial={{ opacity: 0, y: 16, scale: 0.96 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 10, scale: 0.96 }}
+            transition={{ duration: 0.18 }}
+            role="status"
+            aria-live="polite"
+            className={`fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold shadow-2xl border backdrop-blur-md ${
+              isDark
+                ? 'bg-zinc-900/95 text-emerald-300 border-emerald-500/30 shadow-black/60'
+                : 'bg-zinc-900 text-emerald-300 border-zinc-700 shadow-zinc-950/30'
+            }`}
+          >
+            <span className="flex items-center justify-center w-4 h-4 rounded-full bg-emerald-500/20 text-emerald-400">
+              <Check className="w-3 h-3" />
+            </span>
+            <span>{toastMessage}</span>
+          </motion.div>
         )}
       </AnimatePresence>
 

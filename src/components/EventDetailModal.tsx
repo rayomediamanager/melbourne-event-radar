@@ -1,8 +1,9 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { MelbourneEvent } from '../types';
 import { 
   X, Calendar, MapPin, ExternalLink, Building2, 
-  CheckCircle2, ShieldCheck, Compass, Clock, AlertCircle, Archive
+  CheckCircle2, ShieldCheck, Compass, Clock, AlertCircle, Archive,
+  Share2, Check
 } from 'lucide-react';
 import { getCategoryBadgeStyle } from './EventCard';
 import { useTheme } from '../context/ThemeContext';
@@ -11,15 +12,18 @@ import { getCalculatedEventStatus, getLocalDateString } from '../utils/dateUtils
 interface EventDetailModalProps {
   event: MelbourneEvent | null;
   onClose: () => void;
+  onShare: (event: MelbourneEvent) => void;
   todayStr?: string;
 }
 
 export const EventDetailModal: React.FC<EventDetailModalProps> = ({ 
   event, 
   onClose,
+  onShare,
   todayStr = getLocalDateString()
 }) => {
   const { isDark } = useTheme();
+  const [justCopied, setJustCopied] = useState(false);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -35,7 +39,17 @@ export const EventDetailModal: React.FC<EventDetailModalProps> = ({
     };
   }, [event, onClose]);
 
+  useEffect(() => {
+    setJustCopied(false);
+  }, [event?.id]);
+
   if (!event) return null;
+
+  const handleShareClick = () => {
+    onShare(event);
+    setJustCopied(true);
+    setTimeout(() => setJustCopied(false), 1800);
+  };
 
   const categoryBadgeClass = getCategoryBadgeStyle(event.category, isDark);
   const calculatedStatus = getCalculatedEventStatus(event, todayStr);
@@ -263,23 +277,52 @@ export const EventDetailModal: React.FC<EventDetailModalProps> = ({
             </div>
           </div>
 
-          {/* Primary Action Button */}
+          {/* Primary Action & Share Buttons */}
           <div className="space-y-3 pt-2">
-            <a
-              href={event.officialWebsite}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`w-full flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl font-bold text-sm transition-all shadow-lg group cursor-pointer ${
-                isCompleted
-                  ? isDark
-                    ? 'bg-white/[0.08] hover:bg-white/[0.14] text-white shadow-none border border-white/[0.1]'
-                    : 'bg-zinc-800 hover:bg-zinc-900 text-white shadow-none border border-zinc-700'
-                  : 'bg-amber-400 hover:bg-amber-300 text-zinc-950 shadow-amber-400/20'
-              }`}
-            >
-              <span>{isCompleted ? 'Visit Event Website (Archived Record)' : 'Visit Official Event Website'}</span>
-              <ExternalLink className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-            </a>
+            <div className="flex flex-col sm:flex-row gap-3">
+              <a
+                href={event.officialWebsite}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`flex-1 flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl font-bold text-sm transition-all shadow-lg group cursor-pointer ${
+                  isCompleted
+                    ? isDark
+                      ? 'bg-white/[0.08] hover:bg-white/[0.14] text-white shadow-none border border-white/[0.1]'
+                      : 'bg-zinc-800 hover:bg-zinc-900 text-white shadow-none border border-zinc-700'
+                    : 'bg-amber-400 hover:bg-amber-300 text-zinc-950 shadow-amber-400/20'
+                }`}
+              >
+                <span>{isCompleted ? 'Visit Event Website (Archived Record)' : 'Visit Official Event Website'}</span>
+                <ExternalLink className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+              </a>
+
+              <button
+                type="button"
+                onClick={handleShareClick}
+                aria-label={`Share ${event.name}`}
+                className={`sm:w-auto w-full flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl font-bold text-sm border transition-all cursor-pointer shrink-0 ${
+                  justCopied
+                    ? isDark
+                      ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                      : 'bg-emerald-500/15 text-emerald-800 border-emerald-500/35'
+                    : isDark
+                      ? 'bg-white/[0.06] hover:bg-white/[0.12] text-zinc-100 border-white/[0.1]'
+                      : 'bg-zinc-200 hover:bg-zinc-300 text-zinc-900 border-zinc-300'
+                }`}
+              >
+                {justCopied ? (
+                  <>
+                    <Check className="w-4 h-4 shrink-0" />
+                    <span>Link copied!</span>
+                  </>
+                ) : (
+                  <>
+                    <Share2 className="w-4 h-4 shrink-0" />
+                    <span>Share</span>
+                  </>
+                )}
+              </button>
+            </div>
 
             <p className={`text-center text-[11px] ${
               isDark ? 'text-zinc-400' : 'text-zinc-600'

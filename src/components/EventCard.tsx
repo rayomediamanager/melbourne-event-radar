@@ -1,8 +1,8 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { MelbourneEvent, EventCategory } from '../types';
 import { 
   Calendar, MapPin, ExternalLink, ArrowRight, CheckCircle2, 
-  Building2, AlertCircle, Clock
+  Building2, AlertCircle, Clock, Share2, Check
 } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { getCalculatedEventStatus, getLocalDateString } from '../utils/dateUtils';
@@ -10,6 +10,7 @@ import { getCalculatedEventStatus, getLocalDateString } from '../utils/dateUtils
 interface EventCardProps {
   event: MelbourneEvent;
   onViewDetails: (event: MelbourneEvent) => void;
+  onShare: (event: MelbourneEvent) => void;
   todayStr?: string;
 }
 
@@ -48,11 +49,19 @@ export function getCategoryBadgeStyle(category: EventCategory, isDark: boolean =
   }
 }
 
-export const EventCard: React.FC<EventCardProps> = ({ event, onViewDetails, todayStr = getLocalDateString() }) => {
+export const EventCard: React.FC<EventCardProps> = ({ event, onViewDetails, onShare, todayStr = getLocalDateString() }) => {
   const { isDark } = useTheme();
+  const [justCopied, setJustCopied] = useState(false);
   const categoryBadgeClass = getCategoryBadgeStyle(event.category, isDark);
   const calculatedStatus = getCalculatedEventStatus(event, todayStr);
   const isCompleted = calculatedStatus === 'Completed';
+
+  const handleShareClick = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    onShare(event);
+    setJustCopied(true);
+    setTimeout(() => setJustCopied(false), 1800);
+  };
 
   return (
     <div className={`group relative rounded-2xl p-5 sm:p-6 transition-all duration-200 flex flex-col justify-between ${
@@ -200,26 +209,26 @@ export const EventCard: React.FC<EventCardProps> = ({ event, onViewDetails, toda
           )}
         </div>
 
-        <div className={`grid grid-cols-2 gap-2 pt-2 border-t ${
+        <div className={`flex items-center gap-1.5 sm:gap-2 pt-2 border-t ${
           isDark ? 'border-white/[0.04]' : 'border-zinc-300/70'
         }`}>
           <button
             onClick={() => onViewDetails(event)}
-            className={`flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium border transition-all cursor-pointer ${
+            className={`flex-1 flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-medium border transition-all cursor-pointer whitespace-nowrap ${
               isDark 
                 ? 'bg-white/[0.04] hover:bg-white/[0.09] text-zinc-200 hover:text-white border-white/[0.07]' 
                 : 'bg-zinc-200/90 hover:bg-zinc-300 text-zinc-800 hover:text-zinc-950 border-zinc-300/90'
             }`}
           >
             <span>{isCompleted ? 'View Archive' : 'View Details'}</span>
-            <ArrowRight className={`w-3 h-3 ${isDark ? 'text-zinc-400' : 'text-zinc-600'}`} />
+            <ArrowRight className={`w-3 h-3 shrink-0 ${isDark ? 'text-zinc-400' : 'text-zinc-600'}`} />
           </button>
 
           <a
             href={event.officialWebsite}
             target="_blank"
             rel="noopener noreferrer"
-            className={`flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium border transition-all ${
+            className={`flex-1 flex items-center justify-center gap-1.5 px-2.5 py-2 rounded-xl text-[11px] sm:text-xs font-medium border transition-all whitespace-nowrap ${
               isCompleted
                 ? isDark
                   ? 'bg-white/[0.03] hover:bg-white/[0.07] text-zinc-300 hover:text-white border-white/[0.06]'
@@ -230,8 +239,36 @@ export const EventCard: React.FC<EventCardProps> = ({ event, onViewDetails, toda
             }`}
           >
             <span>{isCompleted ? 'Event Website' : 'Official Site'}</span>
-            <ExternalLink className={`w-3 h-3 ${isCompleted ? (isDark ? 'text-zinc-400' : 'text-zinc-600') : (isDark ? 'text-amber-400' : 'text-amber-800')}`} />
+            <ExternalLink className={`w-3 h-3 shrink-0 ${isCompleted ? (isDark ? 'text-zinc-400' : 'text-zinc-600') : (isDark ? 'text-amber-400' : 'text-amber-800')}`} />
           </a>
+
+          <button
+            type="button"
+            onClick={handleShareClick}
+            aria-label={`Share ${event.name}`}
+            title="Copy direct link to event"
+            className={`shrink-0 flex items-center justify-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl text-[11px] sm:text-xs font-medium border transition-all cursor-pointer whitespace-nowrap ${
+              justCopied
+                ? isDark
+                  ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
+                  : 'bg-emerald-500/15 text-emerald-800 border-emerald-500/35'
+                : isDark
+                  ? 'bg-white/[0.04] hover:bg-white/[0.09] text-zinc-300 hover:text-white border-white/[0.07]'
+                  : 'bg-zinc-200/90 hover:bg-zinc-300 text-zinc-700 hover:text-zinc-950 border-zinc-300/90'
+            }`}
+          >
+            {justCopied ? (
+              <>
+                <Check className="w-3 h-3 shrink-0" />
+                <span>Copied</span>
+              </>
+            ) : (
+              <>
+                <Share2 className="w-3 h-3 shrink-0" />
+                <span>Share</span>
+              </>
+            )}
+          </button>
         </div>
       </div>
 
