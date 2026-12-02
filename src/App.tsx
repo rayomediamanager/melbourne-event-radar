@@ -6,7 +6,7 @@ import { EventCard } from './components/EventCard';
 import { EventDetailModal } from './components/EventDetailModal';
 import { SuggestEventModal } from './components/SuggestEventModal';
 import { Footer } from './components/Footer';
-import { EVENTS, FEATURED_EVENT, getVenuesList, isPrimaryVenue, isEventMatchingIndustry } from './data/events';
+import { EVENTS, FEATURED_EVENT, getVenuesList, isEventMatchingVenue, isEventMatchingIndustry } from './data/events';
 import { MelbourneEvent } from './types';
 import { SearchX, Archive, History, ArrowLeft, Clock, ArrowUpDown, Check } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
@@ -277,15 +277,9 @@ export default function App() {
         return false;
       }
 
-      // 3. Venue match (supports 5 primary venues + 'Other Venues')
-      if (selectedVenue !== 'All') {
-        if (selectedVenue === 'Other Venues' || selectedVenue === 'Others') {
-          if (isPrimaryVenue(event.venue)) {
-            return false;
-          }
-        } else if (!event.venue.toLowerCase().includes(selectedVenue.toLowerCase())) {
-          return false;
-        }
+      // 3. Venue match (supports 5 primary venues + 'Other Venues', grouping all Crown venues under 'Crown Melbourne')
+      if (!isEventMatchingVenue(event, selectedVenue)) {
+        return false;
       }
 
       // 4. Keyword Search

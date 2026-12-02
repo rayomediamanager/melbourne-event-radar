@@ -203,19 +203,37 @@ export const PRIMARY_VENUES = [
   'Melbourne Convention and Exhibition Centre',
   'Royal Exhibition Building',
   'CENTREPIECE at Melbourne Park',
-  'Crown Promenade Melbourne',
+  'Crown Melbourne',
   'Rydges Melbourne'
 ] as const;
 
 export const OTHER_VENUE_LABEL = 'Other Venues';
 
-export function isPrimaryVenue(venue: string): boolean {
-  return PRIMARY_VENUES.some((pv) => venue.toLowerCase().includes(pv.toLowerCase()));
+export function getVenueCategory(venue: string): string {
+  const lower = venue.toLowerCase();
+  if (lower.includes('crown')) {
+    return 'Crown Melbourne';
+  }
+  const match = PRIMARY_VENUES.find((pv) => lower.includes(pv.toLowerCase()));
+  return match || OTHER_VENUE_LABEL;
 }
 
-export function getVenueCategory(venue: string): string {
-  const match = PRIMARY_VENUES.find((pv) => venue.toLowerCase().includes(pv.toLowerCase()));
-  return match || OTHER_VENUE_LABEL;
+export function isPrimaryVenue(venue: string): boolean {
+  return getVenueCategory(venue) !== OTHER_VENUE_LABEL;
+}
+
+export function isEventMatchingVenue(event: MelbourneEvent, selectedVenue: string): boolean {
+  if (selectedVenue === 'All') return true;
+  if (selectedVenue === OTHER_VENUE_LABEL || selectedVenue === 'Others') {
+    return !isPrimaryVenue(event.venue);
+  }
+  if (selectedVenue === 'Crown Melbourne') {
+    return event.venue.toLowerCase().includes('crown');
+  }
+  return (
+    getVenueCategory(event.venue) === selectedVenue ||
+    event.venue.toLowerCase().includes(selectedVenue.toLowerCase())
+  );
 }
 
 export function getVenuesList(_events?: MelbourneEvent[]): string[] {
