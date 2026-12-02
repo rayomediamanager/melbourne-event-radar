@@ -1364,6 +1364,30 @@
     ]
   },
   {
+    "id": "future-victoria-2027",
+    "name": "Victorian Chamber and Herald Sun Present: Future Victoria 2027",
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-05",
+    "dateDisplay": "5 February 2027",
+    "venue": "Palladium at Crown",
+    "suburb": "8 Whiteman St, Southbank",
+    "category": "Corporate",
+    "organiser": "Victorian Chamber of Commerce and Industry (VCCI) & Herald Sun",
+    "description": "A post-state-election business and policy luncheon gathering Victorian business, government, and industry leaders to examine economic priorities and what is required to drive Victoria's economic momentum forward.",
+    "officialWebsite": "https://www.victorianchamber.com.au/event/victorian-chamber-and-herald-sun-present-future-victoria-2027",
+    "sourceUrl": "https://www.melbourne.org.au/event/future-victoria-2027",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Economic Policy, State Governance & Business Leadership",
+    "industryCategories": [
+      "Civic",
+      "Commerce"
+    ],
+    "audience": "Victorian Business Executives, Government Leaders, Policy Advisors",
+    "priceFrom": "Tickets & Tables via VCCI",
+    "featured": false
+  },
+  {
     "id": "leadershift-2027",
     "name": "LeaderSHIFT 2027",
     "startDate": "2027-02-12",
@@ -1430,6 +1454,126 @@
     ],
     "audience": "Australian Travel Advisors, Tourism Professionals, Airlines & Destination Exhibitors",
     "priceFrom": "Trade Registration via Visit USA",
+    "featured": false
+  },
+  {
+    "id": "melbourne-supply-chain-operations-technology-summit-2027",
+    "name": "Melbourne Supply Chain & Operations Technology Summit 2027",
+    "startDate": "2027-02-17",
+    "endDate": "2027-02-17",
+    "dateDisplay": "17 February 2027",
+    "venue": "Event Centre on Collins",
+    "suburb": "Level 5, Tower 2, 727 Collins St, Docklands",
+    "category": "Conference",
+    "organiser": "Clutch Events & Australasian Supply Chain Institute (ASCI)",
+    "description": "A one-day practitioner-led summit bringing together over 125 supply chain, logistics, procurement, and operations leaders to examine agentic AI and digital twins, warehouse automation, multi-tier visibility, sourcing resilience, and the 2027 transition to 2D barcodes through keynotes, panels, case studies, and peer roundtables.",
+    "officialWebsite": "https://www.clutchevents.co/events/melbourne-supply-chain-and-operations-technology-summit-2027",
+    "sourceUrl": "https://asci.org.au/Web/iCore/Events/Event_display.aspx?EventKey=20260511",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Supply Chain, Logistics & Operations Technology",
+    "industryCategories": [
+      "Infrastructure",
+      "Commerce"
+    ],
+    "audience": "Supply Chain Directors, Logistics Leaders, Procurement & Operations Executives",
+    "priceFrom": "Registration via Clutch Events",
+    "featured": false
+  },
+  {
+    "id": "melbourne-employment-law-conference-2027",
+    "name": "12th Annual Melbourne Employment Law Conference",
+    "startDate": "2027-02-18",
+    "endDate": "2027-02-19",
+    "dateDisplay": "18–19 February 2027",
+    "venue": "Crown Towers Melbourne (Crown Melbourne)",
+    "suburb": "8 Whiteman St, Southbank",
+    "category": "Conference",
+    "organiser": "The Education Network (TVED)",
+    "description": "A two-day legal and HR CPD conference covering psychosocial hazards, the intersection of WHS and employment law, positive duty obligations, workplace investigations, return-to-work management, general protections claims, genuine redundancy, restraints of trade, and shadow AI governance.",
+    "officialWebsite": "https://www.tved.net.au/conferences/melfeb27/12th-annual-melbourne-employment-law-conference",
+    "sourceUrl": "https://www.tved.net.au/conferences/melfeb27/12th-annual-melbourne-employment-law-conference",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Employment Law, HR Compliance & Workplace Governance",
+    "industryCategories": [
+      "Civic",
+      "Commerce"
+    ],
+    "audience": "Employment Lawyers, In-House Counsel, HR Directors & WHS Practitioners",
+    "priceFrom": "CPD Registration via TVED",
+    "featured": false
+  },
+  {
+    "id": "icrer-2027",
+    "name": "ICRER 2027 (International Conference on Radioecology & Environmental Radioactivity)",
+    "startDate": "2027-02-21",
+    "endDate": "2027-02-26",
+    "dateDisplay": "21–26 February 2027",
+    "venue": "Rydges Melbourne",
+    "suburb": "186 Exhibition St, Melbourne CBD",
+    "category": "Conference",
+    "organiser": "International Union of Radioecology (IUR) / ASN Events",
+    "description": "A six-day international scientific conference on radioecology, environmental radioactivity, and radioprotection, featuring keynote talks, concurrent sessions across seven scientific themes, a Fukushima special session, poster sessions, delegate tours, a welcome reception at Rydges Melbourne rooftop, and a conference dinner at The Terrace, Royal Botanic Gardens.",
+    "officialWebsite": "https://www.icrer2027.com/",
+    "sourceUrl": "https://www.icrer2027.com/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Radioecology, Environmental Science & Radioprotection",
+    "industryCategories": [
+      "Research",
+      "Infrastructure"
+    ],
+    "audience": "Radioecologists, Environmental Scientists, Radiation Protection Researchers & Regulators",
+    "priceFrom": "Delegate Registration via ICRER 2027",
+    "featured": false
+  },
+  {
+    "id": "aiac22-2027",
+    "name": "22nd Australian International Aerospace Congress (AIAC22)",
+    "startDate": "2027-02-22",
+    "endDate": "2027-02-24",
+    "dateDisplay": "22–24 February 2027",
+    "venue": "Sofitel Melbourne on Collins",
+    "suburb": "25 Collins St, Melbourne CBD",
+    "category": "Conference",
+    "organiser": "Royal Aeronautical Society / Defence Science Institute ecosystem",
+    "description": "A three-day aerospace and engineering congress themed around autonomy and space capability, bringing together industry leaders, researchers, engineers, and government delegates for technical sessions, discussion forums, networking, and access to the Avalon International Airshow.",
+    "officialWebsite": "https://aiac.com.au/",
+    "sourceUrl": "https://aiac.com.au/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Aerospace, Space Engineering & Autonomous Systems",
+    "industryCategories": [
+      "Research",
+      "Infrastructure"
+    ],
+    "audience": "Aerospace Engineers, Defence & Space Researchers, Industry Leaders, Government Delegates",
+    "priceFrom": "Delegate Registration via AIAC22",
+    "featured": true
+  },
+  {
+    "id": "ifcbaa-black-tie-gala-dinner-ball-2027",
+    "name": "IFCBAA Black Tie Gala Dinner Ball 2027",
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-27",
+    "dateDisplay": "27 February 2027",
+    "venue": "Crown Melbourne",
+    "suburb": "8 Whiteman St, Southbank",
+    "category": "Corporate",
+    "organiser": "International Forwarders & Customs Brokers Association of Australia (IFCBAA)",
+    "description": "An inaugural black-tie charity gala dinner and industry networking ball for the international freight forwarding and customs broking sector, themed \"Black & White with a Touch of Fabulous,\" featuring a three-course dinner, entertainment, raffles, and silent auctions hosted by MC Sam Kekovich.",
+    "officialWebsite": "https://ifcbaa.com/NC2025/CBFCA/Events/Event_Display.aspx?EventKey=GDBALL27",
+    "sourceUrl": "https://ifcbaa.com/NC2025/CBFCA/Events/Event_Display.aspx?EventKey=GDBALL27",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Freight Forwarding, Customs Broking & International Logistics",
+    "industryCategories": [
+      "Infrastructure",
+      "Commerce"
+    ],
+    "audience": "Freight Forwarders, Customs Brokers, Trade & Logistics Executives",
+    "priceFrom": "Tickets & Tables via IFCBAA",
     "featured": false
   },
   {
@@ -1648,6 +1792,30 @@
     "featured": false
   },
   {
+    "id": "melbourne-cloud-datacenter-convention-2027",
+    "name": "Melbourne Cloud & Datacenter Convention 2027",
+    "startDate": "2027-04-15",
+    "endDate": "2027-04-15",
+    "dateDisplay": "15 April 2027",
+    "venue": "Melbourne Convention and Exhibition Centre",
+    "suburb": "South Wharf",
+    "category": "Conference",
+    "organiser": "W.Media (Cloud Datacenter Convention)",
+    "description": "A one-day digital infrastructure, cloud, and AI conference uniting data centre operators, cloud providers, hyperscalers, enterprise IT leaders, investors, and policymakers across two parallel tracks (Data Center Plenary and AI Infrastructure Stage) covering high-density data centre design, liquid cooling, 800VDC power architectures, grid capacity, sustainability, critical infrastructure security, and sovereign AI.",
+    "officialWebsite": "https://clouddatacenter.events/events/melbourne-cloud-datacenter-convention-2027",
+    "sourceUrl": "https://clouddatacenter.events/events/melbourne-cloud-datacenter-convention-2027",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Data Centres, Cloud Infrastructure & Sovereign AI",
+    "industryCategories": [
+      "Infrastructure",
+      "Commerce"
+    ],
+    "audience": "Data Centre Operators, Cloud Providers, Hyperscalers, Enterprise IT Leaders & Investors",
+    "priceFrom": "Registration via W.Media",
+    "featured": false
+  },
+  {
     "id": "melbourne-home-show-2027",
     "name": "Melbourne Home Show 2027",
     "startDate": "2027-04-16",
@@ -1669,6 +1837,30 @@
     ],
     "audience": "Homeowners, Renovators, Builders, Architects & Home Product Suppliers",
     "priceFrom": "Tickets via Melbourne Home Show",
+    "featured": false
+  },
+  {
+    "id": "spectrum-annual-conference-2027",
+    "name": "Spectrum Annual Conference 2027",
+    "startDate": "2027-04-16",
+    "endDate": "2027-04-16",
+    "dateDisplay": "16 April 2027",
+    "venue": "Melbourne Convention and Exhibition Centre (Clarendon Auditorium)",
+    "suburb": "South Wharf",
+    "category": "Conference",
+    "organiser": "Spectrum: Personality Disorder and Complex Trauma (Eastern Health)",
+    "description": "A one-day mental health conference themed \"DBT in the Present Moment: Connecting the Australian and Global Community,\" bringing together clinicians, researchers, and mental health professionals working with personality disorder and complex trauma to examine current Dialectical Behaviour Therapy (DBT) programs, research, and future directions, alongside launching Spectrum's Australian DBT Community of Practice. Associated pre- and post-conference DBT masterclasses and workshops run on 14, 15, and 19–20 April 2027.",
+    "officialWebsite": "https://www.eventbrite.com.au/e/spectrum-annual-conference-2027-in-persononline-and-other-dbt-events-tickets-2004873496598",
+    "sourceUrl": "https://www.eventbrite.com.au/e/spectrum-annual-conference-2027-in-persononline-and-other-dbt-events-tickets-2004873496598",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Mental Health, Clinical Psychology & DBT Research",
+    "industryCategories": [
+      "Healthcare",
+      "Research"
+    ],
+    "audience": "Clinicians, Psychologists, Mental Health Researchers & Practitioners",
+    "priceFrom": "Tickets via Eventbrite",
     "featured": false
   },
   {
@@ -1696,6 +1888,30 @@
     "featured": false
   },
   {
+    "id": "energy-utilities-technology-summit-vic-2027",
+    "name": "Energy & Utilities Technology Summit VIC 2027",
+    "startDate": "2027-04-20",
+    "endDate": "2027-04-20",
+    "dateDisplay": "20 April 2027",
+    "venue": "Sofitel Melbourne on Collins",
+    "suburb": "25 Collins St, Melbourne CBD",
+    "category": "Conference",
+    "organiser": "Forefront Events Pty Ltd",
+    "description": "A one-day B2B technology and strategy conference bringing together over 130 senior technology, digital, operational, and customer leaders across the energy and utilities sector for panels, case studies, interactive workshops, and roundtables covering grid resilience, AI and data centre energy demand, predictive asset management, OT/IT cybersecurity, and distributed energy resources (DER).",
+    "officialWebsite": "https://forefrontevents.co/event/energy-utilities-technology-summit-vic-2027",
+    "sourceUrl": "https://forefrontevents.co/event/energy-utilities-technology-summit-vic-2027",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Energy, Utilities & Grid Technology",
+    "industryCategories": [
+      "Infrastructure",
+      "Commerce"
+    ],
+    "audience": "Energy & Utilities Technology Leaders, Operational Directors & Grid Strategists",
+    "priceFrom": "Registration via Forefront Events",
+    "featured": false
+  },
+  {
     "id": "ageing-australia-vic-state-conference-2027",
     "name": "2027 VIC State Conference (Ageing Australia)",
     "startDate": "2027-04-21",
@@ -1717,6 +1933,31 @@
     ],
     "audience": "Victorian Aged Care Providers, Sector Leaders, Clinical & Operations Managers, Policymakers",
     "priceFrom": "Registration via Ageing Australia",
+    "featured": false
+  },
+  {
+    "id": "architecture-symposium-material-impacts-melbourne-2027",
+    "name": "The Architecture Symposium: Material Impacts (Melbourne)",
+    "startDate": "2027-04-30",
+    "endDate": "2027-04-30",
+    "dateDisplay": "30 April 2027",
+    "venue": "Melbourne Convention and Exhibition Centre (Clarendon Auditorium)",
+    "suburb": "South Wharf",
+    "category": "Conference",
+    "organiser": "Design Speaks (an Architecture Media program)",
+    "description": "A one-day architecture and design symposium investigating novel approaches to construction, materials, and consumption. It brings together architects, researchers, and industry leaders to examine bio-based solutions, systems-based material thinking, and how material innovations can scale from prototype to commercial practice to reduce the built environment's environmental footprint.",
+    "officialWebsite": "https://designspeaks.com.au/events/2027/04/30/the-architecture-symposium-melbourne-2027",
+    "sourceUrl": "https://designspeaks.com.au/events/2027/04/30/the-architecture-symposium-melbourne-2027",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Architecture, Sustainable Construction & Material Innovation",
+    "industryCategories": [
+      "Infrastructure",
+      "Creative",
+      "Research"
+    ],
+    "audience": "Architects, Built Environment Researchers, Material Innovators & Designers",
+    "priceFrom": "Tickets via Design Speaks",
     "featured": false
   }
 ]
