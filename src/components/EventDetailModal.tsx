@@ -333,6 +333,25 @@ export const EventDetailModal: React.FC<EventDetailModalProps> = ({
             </p>
           </div>
 
+          {/* Editorial Coverage Note */}
+          <div className={`pt-4 border-t text-[11px] leading-relaxed ${
+            isDark ? 'border-white/[0.06] text-zinc-400' : 'border-zinc-300/80 text-zinc-600'
+          }`}>
+            <span>Planning or exhibiting at this event? </span>
+            <a
+              href="https://rayomedia.com.au/hybrid-event-coverage/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`font-medium underline-offset-2 hover:underline transition-colors ${
+                isDark
+                  ? 'text-zinc-300 hover:text-amber-300'
+                  : 'text-zinc-800 hover:text-amber-800'
+              }`}
+            >
+              RAYO Media provides Melbourne event videography, photography &amp; hybrid coverage →
+            </a>
+          </div>
+
           {/* Source Verification Box */}
           <div className={`pt-4 border-t flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs font-medium ${
             isDark ? 'border-white/[0.06] text-zinc-400' : 'border-zinc-300 text-zinc-600'
