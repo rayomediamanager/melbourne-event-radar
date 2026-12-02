@@ -6,7 +6,7 @@ import { EventCard } from './components/EventCard';
 import { EventDetailModal } from './components/EventDetailModal';
 import { SuggestEventModal } from './components/SuggestEventModal';
 import { Footer } from './components/Footer';
-import { EVENTS, getVenuesList, isPrimaryVenue, isEventMatchingIndustry } from './data/events';
+import { EVENTS, FEATURED_EVENT, getVenuesList, isPrimaryVenue, isEventMatchingIndustry } from './data/events';
 import { MelbourneEvent } from './types';
 import { SearchX, Archive, History, ArrowLeft, Clock, ArrowUpDown, Check } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
@@ -374,6 +374,9 @@ export default function App() {
       <Header
         eventCount={EVENTS.length}
         activeMonthLabel={activeHeaderLabel}
+        featuredEvent={FEATURED_EVENT}
+        onViewFeatured={handleOpenEventModal}
+        onShareFeatured={handleShareEvent}
         onSuggestClick={() => setIsSuggestModalOpen(true)}
       />
 

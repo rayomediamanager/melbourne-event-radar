@@ -55,10 +55,18 @@ import { MelbourneEvent, IndustryCategory } from '../types';
 import rawEvents from './events.json';
 import { generateMonthOptions } from '../utils/dateUtils';
 
+// Swap this ID anytime to change the Featured Event spotlight card in the hero header
+export const featuredEventId = 'aime-2027';
+
 // Type assertion ensuring events match the MelbourneEvent interface
 export const EVENTS: MelbourneEvent[] = (rawEvents as MelbourneEvent[]).sort((a, b) => 
   new Date(a.startDate).getTime() - new Date(b.startDate).getTime()
 );
+
+export const FEATURED_EVENT: MelbourneEvent | undefined =
+  EVENTS.find((e) => e.id === featuredEventId) ||
+  EVENTS.find((e) => e.featured) ||
+  EVENTS[0];
 
 export const AVAILABLE_MONTHS = generateMonthOptions(EVENTS);
 
