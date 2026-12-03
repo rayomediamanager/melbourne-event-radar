@@ -204,34 +204,46 @@ export const PRIMARY_VENUES = [
   'Royal Exhibition Building',
   'CENTREPIECE at Melbourne Park',
   'Crown Melbourne',
-  'Rydges Melbourne'
+  'Rydges Melbourne',
+  'Sofitel Melbourne on Collins'
 ] as const;
 
 export const OTHER_VENUE_LABEL = 'Other Venues';
 
-export function getVenueCategory(venue: string): string {
+export function getVenueCategory(venue: string, suburb?: string): string {
   const lower = venue.toLowerCase();
+  const suburbLower = (suburb || '').toLowerCase();
   if (lower.includes('crown')) {
     return 'Crown Melbourne';
+  }
+  if (
+    lower.includes('sofitel') ||
+    lower.includes('25 collins') ||
+    suburbLower.includes('25 collins')
+  ) {
+    return 'Sofitel Melbourne on Collins';
   }
   const match = PRIMARY_VENUES.find((pv) => lower.includes(pv.toLowerCase()));
   return match || OTHER_VENUE_LABEL;
 }
 
-export function isPrimaryVenue(venue: string): boolean {
-  return getVenueCategory(venue) !== OTHER_VENUE_LABEL;
+export function isPrimaryVenue(venue: string, suburb?: string): boolean {
+  return getVenueCategory(venue, suburb) !== OTHER_VENUE_LABEL;
 }
 
 export function isEventMatchingVenue(event: MelbourneEvent, selectedVenue: string): boolean {
   if (selectedVenue === 'All') return true;
   if (selectedVenue === OTHER_VENUE_LABEL || selectedVenue === 'Others') {
-    return !isPrimaryVenue(event.venue);
+    return !isPrimaryVenue(event.venue, event.suburb);
   }
   if (selectedVenue === 'Crown Melbourne') {
     return event.venue.toLowerCase().includes('crown');
   }
+  if (selectedVenue === 'Sofitel Melbourne on Collins' || selectedVenue === 'Sofitel on Collins') {
+    return getVenueCategory(event.venue, event.suburb) === 'Sofitel Melbourne on Collins';
+  }
   return (
-    getVenueCategory(event.venue) === selectedVenue ||
+    getVenueCategory(event.venue, event.suburb) === selectedVenue ||
     event.venue.toLowerCase().includes(selectedVenue.toLowerCase())
   );
 }
