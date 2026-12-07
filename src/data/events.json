@@ -1505,6 +1505,54 @@
     "featured": false
   },
   {
+    "id": "paypal-australian-fashion-festival-2027",
+    "name": "PayPal Australian Fashion Festival 2027",
+    "startDate": "2027-02-19",
+    "endDate": "2027-03-06",
+    "dateDisplay": "19 February – 6 March 2027",
+    "venue": "Royal Exhibition Building",
+    "suburb": "9 Nicholson St, Carlton",
+    "category": "Community",
+    "organiser": "Melbourne Fashion Festival Limited",
+    "description": "Australia's largest consumer-facing fashion event (formerly the PayPal Melbourne Fashion Festival), celebrating over 30 years of Australian fashion across 16 days with 12 premium runway shows over six nights, the National Designer Award, the National Graduate Showcase, a First Nations Designer Runway, and a citywide Independent Program of exhibitions, talks, and workshops (Independent Program: 19–28 February 2027; Premium Runways: 1–6 March 2027; primary hub and Fashion Forecourt at Royal Exhibition Building alongside Independent Program venues across Melbourne).",
+    "officialWebsite": "https://www.australianfashionfestival.com.au/",
+    "sourceUrl": "https://www.australianfashionfestival.com.au/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Fashion, Design, Retail & Creative Arts",
+    "industryCategories": [
+      "Creative",
+      "Commerce"
+    ],
+    "audience": "Fashion Designers, Retail Buyers, Industry Leaders, Media & Fashion Consumers",
+    "priceFrom": "Tickets via Australian Fashion Festival",
+    "featured": true
+  },
+  {
+    "id": "jewellery-industry-fair-melbourne-2027",
+    "name": "10th Jewellery Industry Fair – Melbourne (Melbourne JIF 2027)",
+    "startDate": "2027-02-20",
+    "endDate": "2027-02-21",
+    "dateDisplay": "20–21 February 2027",
+    "venue": "Royal Exhibition Building",
+    "suburb": "9 Nicholson St, Carlton",
+    "category": "Expo",
+    "organiser": "Jewellery Industry Network (JIN)",
+    "description": "A two-day trade-only jewellery industry exhibition and networking event celebrating its 10th edition, connecting jewellery retailers, designers, and manufacturers with local and international suppliers alongside a Saturday morning panel breakfast, the Saturday evening Summer Social, and a Sunday afternoon Jewellers Debate.",
+    "officialWebsite": "https://www.jewelleryindustrysummit.com/melbourne/",
+    "sourceUrl": "https://www.jewelleryindustrysummit.com/melbourne/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Jewellery Trade, Design & Retail Supply",
+    "industryCategories": [
+      "Commerce",
+      "Creative"
+    ],
+    "audience": "Jewellery Retailers, Designers, Manufacturers & Trade Suppliers",
+    "priceFrom": "Trade Registration via JIN",
+    "featured": false
+  },
+  {
     "id": "icrer-2027",
     "name": "ICRER 2027 (International Conference on Radioecology & Environmental Radioactivity)",
     "startDate": "2027-02-21",
@@ -1673,6 +1721,30 @@
     "featured": false
   },
   {
+    "id": "melbourne-international-coffee-expo-2027",
+    "name": "Melbourne International Coffee Expo (MICE) 2027",
+    "startDate": "2027-03-04",
+    "endDate": "2027-03-06",
+    "dateDisplay": "4–6 March 2027",
+    "venue": "Melbourne Convention and Exhibition Centre",
+    "suburb": "South Wharf",
+    "category": "Expo",
+    "organiser": "Prime Creative Media",
+    "description": "The Southern Hemisphere's largest dedicated coffee trade show (14th edition), bringing together café owners, roasters, baristas, green bean producers, and equipment suppliers across the coffee supply chain. Key features include the Café Owners Education Series, Roasters Playground, Trip to Origin sessions, live cuppings and tastings, the inaugural Australian Roasting Awards, the GCR Leaders Symposium breakfast (5 March, 8:00 AM – 11:30 AM), and MICE at Night (5 March, 4:00 PM – 7:00 PM).",
+    "officialWebsite": "https://internationalcoffeeexpo.com/",
+    "sourceUrl": "https://internationalcoffeeexpo.com/attend/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Hospitality, Coffee Trade & Beverage Equipment",
+    "industryCategories": [
+      "Commerce",
+      "Creative"
+    ],
+    "audience": "Café Owners, Roasters, Baristas, Green Bean Producers & Equipment Suppliers",
+    "priceFrom": "Trade & Visitor Registration via MICE",
+    "featured": true
+  },
+  {
     "id": "hospital-pharmacist-symposium-2027",
     "name": "Hospital Pharmacist Symposium 2027",
     "startDate": "2027-03-05",
@@ -1694,6 +1766,30 @@
     ],
     "audience": "Hospital Pharmacists, Clinical Leads, Multidisciplinary Healthcare Teams",
     "priceFrom": "Registration via PSA",
+    "featured": false
+  },
+  {
+    "id": "meat-business-women-australian-national-conference-2027",
+    "name": "Meat Business Women (MBW) 2027 Australian National Conference",
+    "startDate": "2027-03-11",
+    "endDate": "2027-03-11",
+    "dateDisplay": "11 March 2027",
+    "venue": "Melbourne Convention and Exhibition Centre",
+    "suburb": "South Wharf",
+    "category": "Conference",
+    "organiser": "Meat Business Women (MBW)",
+    "description": "An annual national industry and professional development conference (from 9:00 AM AEDT) bringing together women and allies across Australia's meat supply chain for leadership discussions, practical career development, trade stands, networking, and optional behind-the-scenes site tours. Pre-conference activities on 10 March 2027 include morning site tours to Intralox in Lalor and Sealed Air in Fawkner, early registration from 3:00 PM, and an evening networking function (5:30 PM – 7:30 PM).",
+    "officialWebsite": "https://www.meatbusinesswomen.org/2027-australian-national-conference.html",
+    "sourceUrl": "https://www.meatbusinesswomen.org/2027-australian-national-conference.html",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Agribusiness, Meat Supply Chain & Workforce Leadership",
+    "industryCategories": [
+      "Commerce",
+      "Civic"
+    ],
+    "audience": "Women & Allies Across Australia's Meat Supply Chain, Industry Leaders & Employers",
+    "priceFrom": "Registration via MBW",
     "featured": false
   },
   {
@@ -1745,6 +1841,30 @@
     "featured": false
   },
   {
+    "id": "melbourne-international-flower-and-garden-show-2027",
+    "name": "Melbourne International Flower & Garden Show 2027",
+    "startDate": "2027-03-17",
+    "endDate": "2027-03-21",
+    "dateDisplay": "17–21 March 2027",
+    "venue": "Royal Exhibition Building and Carlton Gardens",
+    "suburb": "9 Nicholson St, Carlton",
+    "category": "Expo",
+    "organiser": "IMG & Nursery & Garden Industry Victoria (NGIV)",
+    "description": "The Southern Hemisphere's largest annual horticultural and floral design event, themed \"INTERTWINE\" for 2027. Across five days (9:00 AM daily, with Gardens by Twilight until 9:00 PM on 19–20 March and closing 5:00 PM on 21 March), it showcases outdoor landscape show gardens, achievable and boutique gardens, the indoor Great Hall of Flowers, floral design competitions, workshops, talks, and retail exhibitors.",
+    "officialWebsite": "https://melbflowershow.com.au/",
+    "sourceUrl": "https://melbflowershow.com.au/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Horticulture, Landscape Architecture & Floral Design",
+    "industryCategories": [
+      "Creative",
+      "Commerce"
+    ],
+    "audience": "Landscape Designers, Horticulturists, Florists, Garden Retailers & Visitors",
+    "priceFrom": "Tickets via Melbourne Flower Show",
+    "featured": true
+  },
+  {
     "id": "government-cyber-security-showcase-victoria-2027",
     "name": "Government Cyber Security Showcase Victoria 2027",
     "startDate": "2027-03-18",
@@ -1792,6 +1912,30 @@
     "featured": false
   },
   {
+    "id": "makers-and-shakers-market-melbourne-april-2027",
+    "name": "The Makers and Shakers Market – Melbourne",
+    "startDate": "2027-04-03",
+    "endDate": "2027-04-04",
+    "dateDisplay": "3–4 April 2027",
+    "venue": "Royal Exhibition Building",
+    "suburb": "9 Nicholson St, Carlton",
+    "category": "Community",
+    "organiser": "The Makers and Shakers Market",
+    "description": "A two-day indoor makers and craft market partnered with the Australian Made Campaign, showcasing 185 curated Australian-made stallholders across homewares, slow fashion, and food and drink, alongside drop-in creative workshops, product tastings, kids' activities, and DJs (10:00 AM – 4:00 PM both days).",
+    "officialWebsite": "https://themakersandshakers.com.au/melbourne/",
+    "sourceUrl": "https://themakersandshakers.com.au/melbourne/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Australian Made Craft, Homewares, Slow Fashion & Artisan Retail",
+    "industryCategories": [
+      "Creative",
+      "Commerce"
+    ],
+    "audience": "Makers, Independent Brands, Retail Buyers & Craft Enthusiasts",
+    "priceFrom": "Tickets via Makers & Shakers",
+    "featured": false
+  },
+  {
     "id": "melbourne-cloud-datacenter-convention-2027",
     "name": "Melbourne Cloud & Datacenter Convention 2027",
     "startDate": "2027-04-15",
@@ -1813,6 +1957,30 @@
     ],
     "audience": "Data Centre Operators, Cloud Providers, Hyperscalers, Enterprise IT Leaders & Investors",
     "priceFrom": "Registration via W.Media",
+    "featured": false
+  },
+  {
+    "id": "australasian-quilt-convention-2027",
+    "name": "Australasian Quilt Convention (AQC) 2027",
+    "startDate": "2027-04-15",
+    "endDate": "2027-04-18",
+    "dateDisplay": "15–18 April 2027",
+    "venue": "Royal Exhibition Building",
+    "suburb": "9 Nicholson St, Carlton",
+    "category": "Expo",
+    "organiser": "Expertise Events",
+    "description": "A four-day quilting and textile arts convention and exhibition featuring quilt displays, workshops and classes, and retail/trade exhibitors showcasing fabrics, patterns, sewing and quilting machines, and craft supplies (10:00 AM – 4:30 PM AEST).",
+    "officialWebsite": "https://aqc.com.au/",
+    "sourceUrl": "https://aqc.com.au/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Textiles, Quilting, Craft Trade & Creative Workshops",
+    "industryCategories": [
+      "Creative",
+      "Commerce"
+    ],
+    "audience": "Quilters, Textile Artists, Craft Retailers & Equipment Exhibitors",
+    "priceFrom": "Tickets via AQC",
     "featured": false
   },
   {
@@ -1933,6 +2101,30 @@
     ],
     "audience": "Victorian Aged Care Providers, Sector Leaders, Clinical & Operations Managers, Policymakers",
     "priceFrom": "Registration via Ageing Australia",
+    "featured": false
+  },
+  {
+    "id": "the-hobby-hangout-xl-melbourne-2027",
+    "name": "The Hobby Hangout XL Melbourne 2027",
+    "startDate": "2027-04-24",
+    "endDate": "2027-04-24",
+    "dateDisplay": "24 April 2027",
+    "venue": "Royal Exhibition Building",
+    "suburb": "9 Nicholson St, Carlton",
+    "category": "Expo",
+    "organiser": "The Hobby Hangout",
+    "description": "A one-day trading card and collectibles show bringing together over 300 vendor tables featuring sports cards (NBA, NFL, MLB, AFL, NRL, soccer) and trading card games (Pokémon, One Piece, Yu-Gi-Oh!, Magic: The Gathering), alongside live breaks, dedicated collector trading zones, free-play areas, and guest panels.",
+    "officialWebsite": "https://www.thehobbyhangout.com.au/",
+    "sourceUrl": "https://www.thehobbyhangout.com.au/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Collectibles, Trading Cards & Hobby Retail",
+    "industryCategories": [
+      "Commerce",
+      "Creative"
+    ],
+    "audience": "Card Collectors, Hobby Vendors, Sports & TCG Players",
+    "priceFrom": "Tickets via The Hobby Hangout",
     "featured": false
   },
   {
