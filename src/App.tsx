@@ -19,8 +19,12 @@ import {
   isEventCompleted, 
   formatMonthLabel 
 } from './utils/dateUtils';
-
-const DEFAULT_PAGE_TITLE = 'Melbourne Event Radar';
+import {
+  buildEventJsonLd,
+  buildUpcomingEventsItemListJsonLd,
+  syncDocumentMeta,
+  syncJsonLdScript,
+} from './utils/seo';
 
 async function copyTextToClipboard(text: string): Promise<boolean> {
   if (navigator.clipboard && window.isSecureContext) {
@@ -119,14 +123,23 @@ export default function App() {
     };
   }, []);
 
-  // Sync browser page <title> dynamically to match the open event
+  // Sync browser page <title>, meta tags, canonical URL, and active Event JSON-LD dynamically
   useEffect(() => {
-    if (activeModalEvent) {
-      document.title = `${activeModalEvent.name} | ${DEFAULT_PAGE_TITLE}`;
-    } else {
-      document.title = DEFAULT_PAGE_TITLE;
-    }
+    syncDocumentMeta(activeModalEvent);
+    syncJsonLdScript(
+      'jsonld-active-event',
+      activeModalEvent ? buildEventJsonLd(activeModalEvent) : null
+    );
   }, [activeModalEvent]);
+
+  // Inject ItemList JSON-LD for upcoming events on the main page
+  useEffect(() => {
+    const upcomingEvents = EVENTS.filter((e) => isEventUpcoming(e, todayStr));
+    syncJsonLdScript(
+      'jsonld-upcoming-events',
+      buildUpcomingEventsItemListJsonLd(upcomingEvents)
+    );
+  }, [todayStr]);
 
   // Listen to browser Back/Forward navigation to sync modal state with ?event=slug
   useEffect(() => {
