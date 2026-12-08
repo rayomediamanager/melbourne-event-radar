@@ -1649,6 +1649,30 @@
     "featured": false
   },
   {
+    "id": "connected-health-and-care-summit-apac-2027",
+    "name": "Connected Health & Care Summit APAC 2027",
+    "startDate": "2027-03-03",
+    "endDate": "2027-03-04",
+    "dateDisplay": "3–4 March 2027",
+    "venue": "Crown Promenade & Towers",
+    "suburb": "8 Whiteman St, Southbank",
+    "category": "Conference",
+    "organiser": "RLDatix",
+    "description": "A two-day Asia-Pacific healthcare and aged care conference bringing together health and care leaders to explore AI, connected data systems, workforce innovation, patient safety, clinical governance, and operational performance, featuring customer case studies, peer discussions, and the RLDatix Asia-Pacific Awards & Gala Dinner (3 March at the River Room, Crown Towers Melbourne).",
+    "officialWebsite": "https://events.rldatix.com/event/connected-health-and-care-summit-asia-pacific-2027/home",
+    "sourceUrl": "https://events.rldatix.com/event/connected-health-and-care-summit-asia-pacific-2027/home",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Healthcare Technology, Clinical Governance & Aged Care",
+    "industryCategories": [
+      "Healthcare",
+      "Research"
+    ],
+    "audience": "Healthcare & Aged Care Leaders, Clinical Governance & Patient Safety Executives",
+    "priceFrom": "Registration via RLDatix",
+    "featured": false
+  },
+  {
     "id": "national-biosolids-conference-2027",
     "name": "National Biosolids Conference 2027",
     "startDate": "2027-03-03",
@@ -1841,6 +1865,29 @@
     "featured": false
   },
   {
+    "id": "connect-27-aacs-summit-awards",
+    "name": "Connect 27 (AACS Summit & Awards)",
+    "startDate": "2027-03-17",
+    "endDate": "2027-03-18",
+    "dateDisplay": "17–18 March 2027",
+    "venue": "Crown Melbourne",
+    "suburb": "8 Whiteman St, Southbank",
+    "category": "Conference",
+    "organiser": "Australian Association of Convenience Stores (AACS)",
+    "description": "A two-day convenience retailing summit and awards program bringing together over 600 AACS member retailers, suppliers, and distributors for the Women in Convenience Breakfast (17 March, 7:30 AM – 10:00 AM), the State of the Industry presentation, local and global thought-leadership sessions (18 March Summit, 8:30 AM – 4:00 PM), and the AACS Gala Awards Dinner (700+ guests, 6:30 PM – 11:00 PM), co-located with the C&I Retailing Expo (16–17 March).",
+    "officialWebsite": "https://aacs.org.au/event-directory/connect-27/",
+    "sourceUrl": "https://aacs.org.au/event-directory/connect-27/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Convenience Retailing, FMCG & Wholesale Distribution",
+    "industryCategories": [
+      "Commerce"
+    ],
+    "audience": "Convenience Retailers, FMCG Suppliers, Distributors & Industry Executives",
+    "priceFrom": "Registration via AACS",
+    "featured": false
+  },
+  {
     "id": "melbourne-international-flower-and-garden-show-2027",
     "name": "Melbourne International Flower & Garden Show 2027",
     "startDate": "2027-03-17",
@@ -1889,6 +1936,30 @@
     "featured": false
   },
   {
+    "id": "ascpd-symposium-2027",
+    "name": "ASCPD Symposium 2027",
+    "startDate": "2027-03-19",
+    "endDate": "2027-03-21",
+    "dateDisplay": "19–21 March 2027",
+    "venue": "Crown Conference Centre (Crown Melbourne)",
+    "suburb": "8 Whiteman St, Southbank",
+    "category": "Conference",
+    "organiser": "Australasian Society of Cosmetic and Procedural Dermatologists (ASCPD)",
+    "description": "A three-day medical and aesthetic dermatology conference bringing together dermatologists, surgeons, cosmetic physicians, nurses, and industry professionals for scientific lectures, hands-on workshops, live demonstrations, and an industry exhibition covering botulinum toxins, bioregenerative fillers, lasers, radiofrequency microneedling, and cosmeceutical skincare (Welcome Reception: 19 March, 5:00 PM – 7:00 PM; Gala Dinner: 20 March, 7:00 PM – 11:00 PM at the River Room, Crown Towers Melbourne).",
+    "officialWebsite": "https://ascpd.org.au/events/ascpd-symposium/",
+    "sourceUrl": "https://ascpd.org.au/events/ascpd-symposium/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Cosmetic & Procedural Dermatology, Aesthetic Medicine",
+    "industryCategories": [
+      "Healthcare",
+      "Research"
+    ],
+    "audience": "Dermatologists, Cosmetic Surgeons, Aesthetic Physicians, Nurses & Medical Exhibitors",
+    "priceFrom": "Registration via ASCPD",
+    "featured": false
+  },
+  {
     "id": "the-game-expo-2027",
     "name": "The Game Expo | 2027",
     "startDate": "2027-04-03",
@@ -1933,6 +2004,53 @@
     ],
     "audience": "Makers, Independent Brands, Retail Buyers & Craft Enthusiasts",
     "priceFrom": "Tickets via Makers & Shakers",
+    "featured": false
+  },
+  {
+    "id": "melbourne-franchise-executive-summit-2027",
+    "name": "Melbourne Franchise Executive Summit 2027",
+    "startDate": "2027-04-13",
+    "endDate": "2027-04-13",
+    "dateDisplay": "13 April 2027",
+    "venue": "Rydges Melbourne",
+    "suburb": "186 Exhibition St, Melbourne CBD",
+    "category": "Conference",
+    "organiser": "FRANdata Australia",
+    "description": "A one-day, executive-only franchising conference inviting over 200 franchise systems to examine economic and franchising data insights, challenger brand growth, alternative franchise models, AI and technology, private equity, and policy reform through keynote presentations, facilitated roundtable discussions (Quiet Conversations), and open CEO forums (The CEO Exchange). Registration 8:00 AM, sessions 8:45 AM – 4:30 PM, Post-Summit Reception 4:30 PM – 6:30 PM AEST on the Terrace Rooftop.",
+    "officialWebsite": "https://frandata.com.au/franchise-executive-summit/",
+    "sourceUrl": "https://frandata.com.au/franchise-executive-summit/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Franchising, Retail Strategy & Executive Leadership",
+    "industryCategories": [
+      "Commerce"
+    ],
+    "audience": "Franchise CEOs, Executive Directors, Challenger Brand Leaders & Private Equity Investors",
+    "priceFrom": "Executive Registration via FRANdata",
+    "featured": false
+  },
+  {
+    "id": "financial-services-technology-summit-vic-2027",
+    "name": "Financial Services Technology Summit VIC 2027",
+    "startDate": "2027-04-14",
+    "endDate": "2027-04-14",
+    "dateDisplay": "14 April 2027",
+    "venue": "The Palladium at Crown",
+    "suburb": "8 Whiteman St, Southbank",
+    "category": "Conference",
+    "organiser": "Forefront Events Pty Ltd",
+    "description": "A one-day B2B financial services and banking technology conference bringing together senior technology, digital, data, and transformation leaders across Victoria's banking and financial services sector to explore digital financial services, enterprise architecture, and emerging technology trends.",
+    "officialWebsite": "https://forefrontevents.co/event/financial-services-technology-summit-vic-2027",
+    "sourceUrl": "https://forefrontevents.co/industry/banking-fsi",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Financial Services, Banking Technology & Enterprise Architecture",
+    "industryCategories": [
+      "Commerce",
+      "Infrastructure"
+    ],
+    "audience": "Banking & FSI Technology, Digital, Data & Transformation Leaders",
+    "priceFrom": "Registration via Forefront Events",
     "featured": false
   },
   {
@@ -2125,6 +2243,30 @@
     ],
     "audience": "Card Collectors, Hobby Vendors, Sports & TCG Players",
     "priceFrom": "Tickets via The Hobby Hangout",
+    "featured": false
+  },
+  {
+    "id": "property-council-national-housing-solutions-summit-2027",
+    "name": "Property Council National Housing Solutions Summit 2027",
+    "startDate": "2027-04-29",
+    "endDate": "2027-04-29",
+    "dateDisplay": "29 April 2027",
+    "venue": "Rydges Melbourne",
+    "suburb": "186 Exhibition St, Melbourne CBD",
+    "category": "Conference",
+    "organiser": "Property Council of Australia",
+    "description": "A one-day national property and housing policy conference bringing together government and property industry leaders, urban planners, and practitioners to examine practical strategies and regulatory solutions for accelerating housing supply and delivering more homes faster across Australia.",
+    "officialWebsite": "https://www.propertycouncil.com.au/event/national-housing-solutions-summit-2027",
+    "sourceUrl": "https://www.houseflippers.com.au/events/property-council-national-housing-solutions-summit-2027",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Property Development, Urban Planning & Housing Policy",
+    "industryCategories": [
+      "Infrastructure",
+      "Civic"
+    ],
+    "audience": "Property Industry Leaders, Government Officials, Urban Planners & Housing Practitioners",
+    "priceFrom": "Registration via Property Council",
     "featured": false
   },
   {
