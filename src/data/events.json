@@ -1793,6 +1793,30 @@
     "featured": false
   },
   {
+    "id": "cyber-resilience-summit-vic-2027",
+    "name": "Cyber Resilience Summit VIC 2027",
+    "startDate": "2027-03-03",
+    "endDate": "2027-03-03",
+    "dateDisplay": "3 March 2027",
+    "venue": "Palladium at Crown",
+    "suburb": "8 Whiteman St, Southbank",
+    "category": "Conference",
+    "organiser": "Forefront Events Pty Ltd",
+    "description": "A one-day B2B cybersecurity conference bringing together over 250 CISOs and senior cyber leaders from across Victoria—featuring dedicated IT and Operational Technology (OT) security streams—to examine frontier AI risks, proactive threat intelligence, incident response and recovery, and critical infrastructure protection through keynotes, panels, incident simulations, and interactive workshops (Registration 8:30 AM; sessions 9:00 AM AEDT).",
+    "officialWebsite": "https://forefrontevents.co/event/cyber-resilience-summit-vic-2027/",
+    "sourceUrl": "https://forefrontevents.co/event/cyber-resilience-summit-vic-2027/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Cybersecurity, OT Security & Critical Infrastructure",
+    "industryCategories": [
+      "Infrastructure",
+      "Civic"
+    ],
+    "audience": "CISOs, Senior Cyber Leaders, IT & OT Security Directors",
+    "priceFrom": "Registration via Forefront Events",
+    "featured": false
+  },
+  {
     "id": "connected-health-and-care-summit-apac-2027",
     "name": "Connected Health & Care Summit APAC 2027",
     "startDate": "2027-03-03",
@@ -1959,6 +1983,30 @@
     "audience": "Women & Allies Across Australia's Meat Supply Chain, Industry Leaders & Employers",
     "priceFrom": "Registration via MBW",
     "featured": false
+  },
+  {
+    "id": "customertech-world-melbourne-2027",
+    "name": "CustomerTech World Melbourne 2027",
+    "startDate": "2027-03-11",
+    "endDate": "2027-03-11",
+    "dateDisplay": "11 March 2027",
+    "venue": "Melbourne Convention and Exhibition Centre",
+    "suburb": "South Wharf",
+    "category": "Conference",
+    "organiser": "Clutch Events (supported by Auscontact Association)",
+    "description": "A one-day, invitation-only customer technology conference bringing together over 750 senior Digital, MarTech, and Customer Experience (CX) leaders across three co-located streams (Digital Experience, Marketing Technology, and Customer Experience) covering AI agents, customer data platforms (CDPs), CRM and automation, eCommerce, loyalty, and contact centre transformation through keynotes, panels, peer roundtables, technical workshops, expo demos, and curated 1-to-1 meetings (Opening keynote 9:20 AM AEDT, concluding with networking drinks).",
+    "officialWebsite": "https://www.customertechworld.com/melbourne/overview",
+    "sourceUrl": "https://www.customertechworld.com/melbourne/overview",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Customer Experience, MarTech, CRM & Digital Experience",
+    "industryCategories": [
+      "Commerce",
+      "Creative"
+    ],
+    "audience": "Senior Digital, MarTech, CX, CRM & Contact Centre Leaders",
+    "priceFrom": "Invitation-Only via Clutch Events",
+    "featured": true
   },
   {
     "id": "melbourne-stem-women-graduate-careers-event-2027",
