@@ -1388,6 +1388,54 @@
     "featured": false
   },
   {
+    "id": "optima-con-27",
+    "name": "OPTIMA-CON 27",
+    "startDate": "2027-02-08",
+    "endDate": "2027-02-10",
+    "dateDisplay": "8–10 February 2027",
+    "venue": "State Library Victoria",
+    "suburb": "328 Swanston St, Melbourne CBD",
+    "category": "Conference",
+    "organiser": "ARC Training Centre in Optimisation Technologies, Integrated Methodologies, and Applications (OPTIMA)",
+    "description": "A three-day national optimisation and operations research conference (8:30 AM – 5:00 PM AEDT daily) themed \"Turning Optimisation into Impact,\" bringing together over 45 speakers across industry, government, and academia to connect mathematical optimisation, AI, and machine learning with real-world operational challenges through applied case studies, hands-on industry challenge workshops, an industry breakfast panel, and a careers and pathways networking session.",
+    "officialWebsite": "https://con27.optima.org.au/",
+    "sourceUrl": "https://con27.optima.org.au/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Mathematical Optimisation, Operations Research & AI",
+    "industryCategories": [
+      "Research",
+      "Commerce"
+    ],
+    "audience": "Operations Researchers, Data Scientists, AI Engineers, Industry & Academic Leaders",
+    "priceFrom": "Registration via OPTIMA",
+    "featured": false
+  },
+  {
+    "id": "australian-leadership-development-summit-2027",
+    "name": "Australian Leadership Development Summit 2027",
+    "startDate": "2027-02-08",
+    "endDate": "2027-02-10",
+    "dateDisplay": "8–10 February 2027",
+    "venue": "RMIT University (Building 80)",
+    "suburb": "435–457 Swanston St, Melbourne CBD",
+    "category": "Conference",
+    "organiser": "Leadership Victoria & RMIT University",
+    "description": "A three-day national leadership conference themed \"Insight to Impact: Celebrating and Advancing Leadership Development in Australia and Beyond,\" bringing together leadership development practitioners, researchers, educators, HR/L&D leaders, and consultants to bridge leadership theory and practice through plenary keynotes, cross-sector working sessions, and parallel research and practice streams (Day 1 Opening Plenary at Queen Victoria Women's Centre, 3:00 PM – 7:30 PM; Days 2–3 at RMIT Building 80).",
+    "officialWebsite": "https://events.humanitix.com/2027-australian-leadership-development-summit-final",
+    "sourceUrl": "https://events.humanitix.com/2027-australian-leadership-development-summit-final",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Leadership Development, HR/L&D & Executive Education",
+    "industryCategories": [
+      "Research",
+      "Civic"
+    ],
+    "audience": "Leadership Practitioners, HR & L&D Leaders, Researchers, Educators & Consultants",
+    "priceFrom": "Tickets via Humanitix",
+    "featured": false
+  },
+  {
     "id": "leadershift-2027",
     "name": "LeaderSHIFT 2027",
     "startDate": "2027-02-12",
@@ -1601,6 +1649,78 @@
     "featured": true
   },
   {
+    "id": "aaus-skytech-2027",
+    "name": "AAUS SkyTech 2027",
+    "startDate": "2027-02-22",
+    "endDate": "2027-02-23",
+    "dateDisplay": "22–23 February 2027",
+    "venue": "Melbourne CBD & Avalon 2027 Event Site",
+    "suburb": "Melbourne CBD / Avalon Airport",
+    "category": "Conference",
+    "organiser": "Australian Association for Uncrewed Systems (AAUS)",
+    "description": "A two-day uncrewed systems and aviation technology conference (9:00 AM – 4:00 PM AEDT) bringing together industry leaders, innovators, and policymakers to examine the future of uncrewed flight, drones, robotics, autonomous technologies, and Advanced Air Mobility (AAM) across defence, logistics, agriculture, and emergency response, alongside access to the Avalon 2027 exhibition (Day 1 in Melbourne CBD; Day 2 at Avalon Airport).",
+    "officialWebsite": "https://aaus.org.au/skytech2027",
+    "sourceUrl": "https://aaus.org.au/skytech2027",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Uncrewed Systems, Drones, Robotics & Advanced Air Mobility",
+    "industryCategories": [
+      "Infrastructure",
+      "Research"
+    ],
+    "audience": "Aviation & Drone Industry Leaders, Robotics Innovators, Defence & Policymakers",
+    "priceFrom": "Registration via AAUS",
+    "featured": false
+  },
+  {
+    "id": "ciso-critical-infrastructure-melbourne-2027",
+    "name": "CISO Critical Infrastructure Melbourne 2027",
+    "startDate": "2027-02-24",
+    "endDate": "2027-02-24",
+    "dateDisplay": "24 February 2027",
+    "venue": "Pullman Melbourne Albert Park",
+    "suburb": "65 Queens Rd, Albert Park",
+    "category": "Conference",
+    "organiser": "Corinium Global Intelligence",
+    "description": "A one-day cybersecurity conference bringing together over 200 CISOs, CTOs, CIOs, and senior information security leaders from Australia's essential services (energy, water, telecommunications, transport, government, and healthcare) to examine SOCI Act compliance, cyber resilience, proactive threat intelligence, and adaptive security leadership across 20+ speaker sessions.",
+    "officialWebsite": "https://critical-infrastructure-mel.coriniumintelligence.com/",
+    "sourceUrl": "https://critical-infrastructure-mel.coriniumintelligence.com/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Cybersecurity, Critical Infrastructure & SOCI Compliance",
+    "industryCategories": [
+      "Infrastructure",
+      "Civic"
+    ],
+    "audience": "CISOs, CTOs, CIOs & Essential Services Information Security Leaders",
+    "priceFrom": "Registration via Corinium",
+    "featured": false
+  },
+  {
+    "id": "cmo-summit-anz-h1-2027",
+    "name": "CMO Summit 2027 (CMO ANZ H1 2027)",
+    "startDate": "2027-02-24",
+    "endDate": "2027-02-25",
+    "dateDisplay": "24–25 February 2027",
+    "venue": "InterContinental Melbourne The Rialto",
+    "suburb": "495 Collins St, Melbourne CBD",
+    "category": "Conference",
+    "organiser": "Marcus Evans Group",
+    "description": "A two-day, invitation-only executive marketing summit bringing together Chief Marketing Officers (CMOs), VPs, Directors, and General Managers of Marketing across Australia and the Asia-Pacific to benchmark strategies on AI-first marketing, brand growth and ROI measurement, AI-driven customer discovery, customer experience at scale, and marketing team transformation through keynotes, case studies, interactive peer forums, and curated one-to-one vendor meetings.",
+    "officialWebsite": "https://www.marcusevans.com/summit/cmoanz/feb27/",
+    "sourceUrl": "https://www.marcusevans.com/summit/cmoanz/feb27/",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Executive Marketing, AI Marketing & Customer Experience",
+    "industryCategories": [
+      "Creative",
+      "Commerce"
+    ],
+    "audience": "CMOs, VPs, Marketing Directors & General Managers of Marketing",
+    "priceFrom": "Invitation-Only via Marcus Evans",
+    "featured": false
+  },
+  {
     "id": "ifcbaa-black-tie-gala-dinner-ball-2027",
     "name": "IFCBAA Black Tie Gala Dinner Ball 2027",
     "startDate": "2027-02-27",
@@ -1623,6 +1743,30 @@
     "audience": "Freight Forwarders, Customs Brokers, Trade & Logistics Executives",
     "priceFrom": "Tickets & Tables via IFCBAA",
     "featured": false
+  },
+  {
+    "id": "ieee-vr-2027",
+    "name": "IEEE Conference on Virtual Reality and 3D User Interfaces (IEEE VR) 2027",
+    "startDate": "2027-02-27",
+    "endDate": "2027-03-03",
+    "dateDisplay": "27 February – 3 March 2027",
+    "venue": "Melbourne Convention and Exhibition Centre",
+    "suburb": "South Wharf",
+    "category": "Conference",
+    "organiser": "IEEE Computer Society (Visualization and Graphics Technical Community)",
+    "description": "A five-day international academic and industry research conference dedicated to virtual reality (VR), augmented reality (AR), extended reality (XR), and 3D user interfaces, featuring peer-reviewed paper presentations, technical workshops, tutorials, interactive demos, and exhibitions covering spatial computing, embodied AI, haptics, and immersive interaction.",
+    "officialWebsite": "https://ieeevr.org/2027/",
+    "sourceUrl": "https://www.melbournecb.com.au/events-calendar/conferences/ieee-conference-on-virtual-reality-and-3d-user-interfaces-ieee-vr?recid=26400",
+    "lastVerified": "December 2026",
+    "status": "Confirmed",
+    "industry": "Virtual Reality, Spatial Computing & 3D User Interfaces",
+    "industryCategories": [
+      "Research",
+      "Creative"
+    ],
+    "audience": "XR/VR Researchers, Spatial Computing Engineers, Academics & Tech Exhibitors",
+    "priceFrom": "Registration via IEEE VR",
+    "featured": true
   },
   {
     "id": "strata-law-forum-2027",
